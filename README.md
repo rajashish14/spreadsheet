@@ -6,7 +6,7 @@ I built it as an assignment submission with the goal of making the interface fee
 
 ## Links
 
-- Live Demo: `TO_BE_ADDED`
+- Live Demo: `https://spreadsheet-xi.vercel.app/`
 - Repository: `https://github.com/rajashish14/spreadsheet`
 
 ## What it does
